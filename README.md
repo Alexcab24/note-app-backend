@@ -15,7 +15,7 @@ npm install
 Crea un archivo `.env` en la raíz del proyecto con al menos:
 ```bash
 PORT=3001
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/estudio?schema=public"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/notes?schema=public"
 ```
 
 - Puedes cambiar usuario, contraseña, puerto o nombre de base de datos según necesites.
